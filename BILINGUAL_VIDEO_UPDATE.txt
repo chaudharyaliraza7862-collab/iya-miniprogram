@@ -1,0 +1,32 @@
+LIYA / AMELIA — BILINGUAL PORTFOLIO UPDATE
+
+WHAT CHANGED
+- The same navigation layout is now used on Home, Personal Profile, Portfolio, Contact and project detail pages.
+- The English / Chinese language switch is inside the navigation bar.
+- The homepage directory now shows Personal Profile and Contact me directly, followed by a clickable Portfolio heading and project list.
+- Selecting a project on the homepage loads its cover or plays its saved video in the right-side terminal preview. The Portfolio archive continues to show playable video presentations.
+- The homepage Explore me button opens Personal Profile. The About page now uses a working My Portfolio button that opens the Portfolio archive.
+- Sections 03 and 04 have been redesigned using the supplied references: an eight-card capability matrix and a six-stage production pipeline. All new text has English and Chinese versions and is editable under Admin > Page content & branding > Personal Profile.
+- Section 06 now has one Contact action. The footer retains one Apply Now link and no longer displays Admin access.
+- Client Reviews has been removed from the admin navigation, overview and editor. Existing review records are not deleted. If no reviews are stored, the public review section is hidden.
+
+REPLACE YOUR CURRENT PROJECT
+1. Back up your current folder first.
+2. Extract this ZIP into: C:\Users\DELL\Downloads\liya
+3. Copy/replace the matching public/ and functions/ files. This is an update package: keep all other existing assets and project files that are not included in the ZIP.
+4. Do NOT delete or replace your existing .wrangler folder, wrangler.jsonc, D1 database, Cloudflare secrets or R2 bucket settings. No database migration is required.
+
+DEPLOY TO YOUR EXISTING CLOUDFLARE PAGES PROJECT
+Open Command Prompt in the project folder and run:
+
+  npx wrangler pages deploy public --project-name=liya
+
+Then open your website and press Ctrl + F5 once to refresh cached files. Admin remains at /admin and uses your existing username and password.
+
+VIDEO STORAGE NOTE
+The existing VIDEOS R2 binding and video API are unchanged. This visual/navigation update does not increase the current direct-upload size limit: direct browser upload remains limited to 50 MiB in this version. Larger videos can still be added using a hosted HTTPS video URL.
+
+PRESERVATION
+- Existing D1 projects, project order, profile data, inbox messages, credentials and stored media are retained.
+- Existing review records are retained even though the review editor has been removed.
+- Existing logo and other local assets are not replaced by this update.
